@@ -1,0 +1,133 @@
+/*configuracion general*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+
+/*header*/
+header{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+
+header h1{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+header p{
+    font-size: 18px;
+}
+
+/*Menu*/
+
+nav{
+    margin-top: 20px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+}
+
+nav a:hover{
+    color: cyan;
+}
+
+/* Contenido principal*/
+main{
+    width: 85%;
+    margin: 40px auto;
+}
+
+/*Presentación*/
+
+.presentacion{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    color: black;
+}
+
+.presentacion img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    
+}
+
+/*Titulos*/
+
+h2{
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+/*Tarjetas*/
+.habilidades, .proyectos{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+
+.tarjeta{
+    background-color: white;
+    color: black;
+    padding: 25px;
+    width: 300px;
+    border-radius: 15px;
+
+}
+
+/*botones / links*/
+.contacto a{
+
+    display: inline-block;
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-top: 10px;
+
+}
+
+
+.contacto{
+
+    background-color: white;
+    color:black;
+    margin-top:30px;
+    padding:30px;
+    border-radius:15px;
+
+}
+
+/*Footer*/
+
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
